@@ -1,10 +1,10 @@
 # FUTURE_DS_03
-# Business Sales Performance Analytics
+# Marketing Funnel & Conversion Performance Analysis
 
 ## Overview
-This project is the submission for Task 1 of my Data Science Internship at Future Interns.
+This repository is the submission for Task 3 of my Data Science Internship at Future Interns.
 
-The project analyzes the Business Sales dataset using Power BI to identify sales trends, profitable products, regional performance, and customer behavior. The dashboard provides interactive insights to support business growth and data-driven decision-making.
+This project analyzes the Bank Marketing Dataset using Power BI to understand customer conversion behavior, marketing campaign effectiveness, lead generation performance, and funnel drop-off points. The dashboard provides interactive insights to help businesses optimize marketing strategies, improve conversion rates, and increase customer acquisition.
 
 ## Tools Used
 - Microsoft Power BI Desktop
@@ -12,31 +12,31 @@ The project analyzes the Business Sales dataset using Power BI to identify sales
 - DAX
 
 ## Dashboard Features
-- KPI Cards (Sales, Profit, Orders, Quantity, Profit Margin)
-- Sales Trend Analysis
-- Top 10 Products
-- Top 10 Customers
-- Sales by Category
-- Regional Sales Map
-- Customer Segment Analysis
-- Discount vs Profit Analysis
-- Interactive Slicers (Region, Category, Segment, Year)
-- Drill Down Functionality
+- KPI Cards (Total Contacts, Total Customers, Conversion Rate, Drop-Off Rate, Average Balance)
+- Lead Conversion Funnel Analysis
+- Channel Performance Analysis
+- Job-wise Customer Conversion Analysis
+- Conversion Rate Trend by Month
+- Housing Loan Impact on Conversion
+- Education-wise Conversion Analysis
+- Interactive Slicers (Month, Job, Education, Housing, Contact Type)
+- Key Insights & Marketing Recommendations
 
 ## Key Objectives
-- Analyze revenue trends over time
-- Identify top-performing products
-- Identify top and frequent customers
-- Evaluate regional performance
-- Understand customer segments
-- Measure the impact of discounts on profit
+- Analyze traffic-to-customer conversion performance
+- Identify major funnel drop-off points
+- Compare conversion rates across customer segments
+- Evaluate marketing channel effectiveness
+- Understand customer characteristics influencing conversion
+- Identify high-converting customer groups
+- Provide data-driven recommendations to improve marketing outcomes
 
 ## Outcome
-The dashboard transforms raw numerical sales data into meaningful business insights. It helps businesses improve profitability, optimize sales strategies, and identify growth opportunities through interactive visualizations.
+The dashboard transforms raw marketing campaign data into actionable business insights, enabling organizations to identify conversion opportunities, optimize marketing efforts, improve lead quality, reduce funnel drop-offs, and increase customer acquisition rates.
 
 ## Project Details
-- **Project:** Business Sales Performance Analytics
-- **Dataset:** Sample - Superstore.csv
+- **Project:** Marketing Funnel & Conversion Performance Analysis
+- **Dataset:** bank.csv
 - **Internship:** Future Interns - Data Science Internship
 
 ## Author
